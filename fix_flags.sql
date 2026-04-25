@@ -1,0 +1,12 @@
+USE linguaflow;
+UPDATE languages SET flag='es' WHERE id=1;
+UPDATE languages SET flag='fr' WHERE id=2;
+UPDATE languages SET flag='de' WHERE id=3;
+UPDATE languages SET flag='jp' WHERE id=4;
+UPDATE languages SET flag='cn' WHERE id=5;
+UPDATE languages SET flag='it' WHERE id=6;
+UPDATE languages SET flag='br' WHERE id=7;
+UPDATE languages SET flag='sa' WHERE id=8;
+UPDATE languages SET flag='in' WHERE id=9;
+UPDATE languages SET flag='kr' WHERE id=10;
+SELECT id, name, flag FROM languages;

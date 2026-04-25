@@ -1,0 +1,10 @@
+In app.py, update the MySQL config section (lines 14-19) to this:
+
+app.config['MYSQL_HOST']     = os.environ.get('MYSQL_HOST', 'localhost')
+app.config['MYSQL_USER']     = os.environ.get('MYSQL_USER', 'root')
+app.config['MYSQL_PASSWORD'] = os.environ.get('MYSQL_PASSWORD', 'your_local_password')
+app.config['MYSQL_DB']       = os.environ.get('MYSQL_DB', 'linguaflow')
+app.config['MYSQL_PORT']     = int(os.environ.get('MYSQL_PORT', 3306))
+app.config['MYSQL_CURSORCLASS'] = 'DictCursor'
+
+This way it works both locally AND on Railway.
